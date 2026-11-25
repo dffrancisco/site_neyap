@@ -183,7 +183,7 @@ form.addEventListener('submit', (ev) => {
       fetch(WEBHOOK_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ nome, whatsapp: zapEl.value, empresa, vendedores, segmento: 'Vendedores: ' + vendedores, interesse: 'demonstracao', pagina: window.location.href, utms, ...fbIds() }),
+        body: JSON.stringify({ nome, whatsapp: zapEl.value, empresa, vendedores, segmento: 'Vendedores: ' + vendedores, interesse: 'demonstracao', pagina: window.location.href, utms, origem: window.neyapOrigem?.(), ...fbIds() }),
         keepalive: true,
       }).catch(() => {});
     } catch (e) { /* nao bloqueia */ }

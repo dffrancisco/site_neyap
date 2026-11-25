@@ -1,4 +1,5 @@
 import './style.css';
+import './origem.js';
 import './motion.js';
 import './demo-form.js';
 

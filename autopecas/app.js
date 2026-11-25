@@ -123,7 +123,7 @@ form.addEventListener('submit', (ev) => {
   fetch(WEBHOOK_URL, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ nome: n, loja, cidade, whatsapp: zap.value, interesse, pagina: window.location.href, utms, ...fbIds() }),
+    body: JSON.stringify({ nome: n, loja, cidade, whatsapp: zap.value, interesse, pagina: window.location.href, utms, origem: window.neyapOrigem?.(), ...fbIds() }),
     signal: ctrl ? ctrl.signal : undefined,
   }).then((r) => {
     if (!r.ok) throw new Error('webhook ' + r.status);

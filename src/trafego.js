@@ -177,7 +177,7 @@ if (form) {
     };
     const payload = {
       ...d, interesse: 'gestao-trafego', origem_cta: origem,
-      pagina: window.location.href, referrer: document.referrer || '', utms, ...fbIds(),
+      pagina: window.location.href, referrer: document.referrer || '', utms, origem: window.neyapOrigem?.(), ...fbIds(),
     };
 
     // Conversão própria (LeadTrafego, ação 7907945504 no Google Ads). Dispara só quando o n8n responde {"ok": true},
