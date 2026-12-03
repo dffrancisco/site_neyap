@@ -1,0 +1,52 @@
+# Neyap
+
+> Neyap é um CRM para WhatsApp feito para empresas com vendedores. Ele coloca a equipe toda no mesmo número de WhatsApp, organiza as vendas em funil e mostra a venda, a perda e o motivo de cada atendimento, por vendedor e por loja. Planos a partir de R$280 por mês, com implantação feita pela equipe. Empresa de Brasília (DF), Brasil.
+
+## O que o Neyap faz
+
+- Multiatendimento: vários vendedores no mesmo número de WhatsApp, cada um com o seu acesso, com distribuição automática das conversas.
+- Funil de vendas com motivo de perda: ao fechar o atendimento, o vendedor marca se vendeu ou perdeu, e por quê (preço, produto em falta, demora, cliente parou de responder).
+- Neyap Insights: relatório de vendas, perdas, motivos e tempo de primeira resposta por vendedor e por loja, montado a partir do funil, sem planilha.
+- Lista de retorno: clientes que pararam de responder, com o vendedor e há quantos dias. Cadências e mensagens agendadas para o retorno.
+- Respostas prontas compartilhadas pela equipe e chatbot com fluxo visual para triagem e atendimento fora do horário.
+- WhatsApp oficial da Meta (API): instalação, modelos aprovados e campanhas com limite por hora. Também funciona com o número que a empresa já usa.
+- Outros canais na mesma caixa: Instagram, Facebook, e-mail e chat do site.
+- API aberta, webhooks e ligações pelo próprio Neyap.
+- Se um vendedor sai da empresa, as conversas e os contatos continuam no Neyap.
+
+## Preço (em reais, por mês)
+
+- Até 3 vendedores: R$280 por mês, 1 loja e 1 número de WhatsApp.
+- Até 8 vendedores: R$397 por mês, 1 loja e 1 número de WhatsApp.
+- Acima de 8 vendedores, várias lojas, filiais ou números: sob consulta.
+- Loja ou número a mais: R$200 por mês cada.
+- Instalação do WhatsApp oficial da Meta: R$800 por número, cobrança única. As mensagens da API oficial são pagas direto à Meta.
+- Todas as faixas incluem o Insights, a implantação feita pela equipe e suporte por WhatsApp com pessoas da equipe.
+- O Neyap não cobra por mensagem enviada ou recebida, nem por vendedor dentro da faixa.
+
+## Para quem é
+
+- Lojas de autopeças: orçamento que some, peça em falta e vendedor sem número próprio.
+- Lojas e varejo com vários vendedores no mesmo WhatsApp.
+- Distribuidoras e atacado: pedidos de revendedores no funil, com o histórico de cada cliente.
+- Empresas de serviço: orçamento, retorno e fechamento no mesmo lugar, com o motivo de cada proposta perdida.
+
+## Empresa
+
+- O Neyap é um sistema da Vyzo Consultoria e Tecnologia da Informação LTDA, CNPJ 55.700.950/0001-10, Brasília (DF).
+- Em uso desde fevereiro de 2025. As empresas clientes já atenderam mais de 190 mil conversas e 3,5 milhões de mensagens pelo Neyap.
+- Contato: WhatsApp (61) 2099-4303, https://wa.me/556120994303
+
+## Páginas
+
+- [Página inicial](https://neyap.com.br/): o que é o Neyap, telas do Insights, preço e perguntas frequentes.
+- [CRM para WhatsApp](https://neyap.com.br/crm-whatsapp/): como o Neyap funciona para equipes de venda.
+- [CRM para autopeças](https://neyap.com.br/autopecas/): o Neyap para lojas de autopeças.
+
+## Blog
+
+- [Mensagens de atendimento no WhatsApp: modelos prontos](https://neyap.com.br/blog/mensagens-de-atendimento-whatsapp/)
+- [WhatsApp oficial para empresa: quando vale trocar](https://neyap.com.br/blog/whatsapp-oficial-para-empresa/)
+- [Relatório de vendas WhatsApp: quanto sua loja vende](https://neyap.com.br/blog/relatorio-de-vendas-whatsapp/)
+- [Relatório de vendas por vendedor no WhatsApp](https://neyap.com.br/blog/relatorio-de-vendas-por-vendedor-whatsapp/)
+- [Cliente pediu orçamento e sumiu: como recuperar](https://neyap.com.br/blog/cliente-pediu-orcamento-e-sumiu/)

@@ -340,6 +340,7 @@
 .artigo a { color: var(--color-neyap-brand); text-decoration: underline; text-underline-offset: 3px; }
 .artigo strong { color: var(--color-neyap-ink); }
 .artigo blockquote { border-left: 4px solid var(--color-neyap-brand); background: var(--color-neyap-brand-tint); padding: 1rem 1.25rem; margin: 1.5rem 0; border-radius: 0 8px 8px 0; }
+.artigo blockquote p:last-child { margin-bottom: 0; }
 .artigo table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.95rem; }
 .artigo th, .artigo td { border: 1px solid var(--color-neyap-border); padding: 0.6rem 0.75rem; text-align: left; }
 
